@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>My Search</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+
+<body>
+
+<h1>My Search Engine</h1>
+
+<form action="/search">
+
+<input type="text" name="q">
+
+<button type="submit">Search</button>
+
+</form>
+
+</body>
+
+</html>
